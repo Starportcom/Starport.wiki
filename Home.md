@@ -27,15 +27,16 @@ $ git checkout -b issues/0
 - チーム内のコーディングルールはそのうち用意します...
 - 基本[PSR-0,1,2](http://9ensan.com/blog/programming/php/php-psr-coding-standards/)に法りますが、そこまで厳密ではないです
 - とりあえず読み易ければOK
+- コーディングが完了したらoriginにプッシュし、[作業中]ラベルを[作業完了]に張り替える
+`$ git push origin issues/0`
 
 ### 4. プルリクを出す
 ```
 Pull requests #1 ログインに失敗する #0
 ```
 - issueのリンク、あれば動作手順と期待結果を書く
-- issueの[作業中]ラベルを[作業完了]ラベルに張り替える
 - 自分以外のチームメンバーにレビューを依頼(reviewerに設定)し、[レビュー待ち]ラベルを貼る
-- 基本的にissuesブランチからdevelopブランチにプルリクを出す`$ git push origin issues/0`
+- 基本的にissuesブランチからdevelopブランチにプルリクを出す
 
 ### 5. コードレビュー
 - コードの妥当性、改善点をあれば指摘する
