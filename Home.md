@@ -17,6 +17,16 @@ Issues #0 ログインに失敗する
 - 担当者(Assignee)もこの時に決められるなら貼る
 
 ### 2. branchを切る
+- ローカルのmasterブランチを最新に更新
+```
+$ git fetch origin master
+$ git pull origin master
+```
+- ブランチをmasterに切り替える
+```
+$ git checkout master
+```
+- issueブランチを作成して切り替える
 ```
 $ git checkout -b issues/0
 ```
@@ -28,7 +38,9 @@ $ git checkout -b issues/0
 - 基本[PSR-0,1,2](http://9ensan.com/blog/programming/php/php-psr-coding-standards/)に法りますが、そこまで厳密ではないです
 - とりあえず読み易ければOK
 - コーディングが完了し、ローカルで問題がなければoriginにプッシュ
-`$ git push origin issues/0`
+```
+$ git push origin issues/0
+```
 - [作業中]ラベルを[作業完了]に張り替える
 
 ### 4. プルリクを出す
