@@ -27,7 +27,9 @@ $ git checkout -b issues/0
 - チーム内のコーディングルールはそのうち用意します...
 - 基本[PSR-0,1,2](http://9ensan.com/blog/programming/php/php-psr-coding-standards/)に法りますが、そこまで厳密ではないです
 - とりあえず読み易ければOK
-- コーディングが完了したらoriginにプッシュ`$ git push origin issues/0`、[作業中]ラベルを[作業完了]に張り替える
+- コーディングが完了し、ローカルで問題がなければoriginにプッシュ
+`$ git push origin issues/0`
+- [作業中]ラベルを[作業完了]に張り替える
 
 ### 4. プルリクを出す
 ```
