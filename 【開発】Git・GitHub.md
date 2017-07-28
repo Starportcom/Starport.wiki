@@ -66,11 +66,11 @@ origin/issues/0 -> upstream/develop
 upstream/develop -> upstream/master
 ```
 
-### upstream/origin
+### upstream/master
 - プロジェクトの本体です
 - 本番にはこのリモートブランチがデプロイされます
 - ここにはpush厳禁、fetch・pull専用です
-- upstream/developからここへのマージ作業はどうしましょうかね
+- upstream/developからここへのマージ作業はどうしましょうかねpullreq出せるのかな
 - 暫定でローカルのmasterブランチはこのリモートブランチを追跡するようにします(developの方がいいかも？)
 
 ### upstream/develop
