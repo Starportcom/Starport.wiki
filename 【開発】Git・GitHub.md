@@ -1,4 +1,4 @@
-## コミットコメントの書き方
+## コミットコメント
 コミットコメントはチケット駆動式(?)で以下のフォーマットに沿って書くようにします
 ```
 種別:[#issue番号] コミットの要約
@@ -39,14 +39,14 @@ close #0 リクエスト先を正しく修正しました
 ```
 のように、先頭に`close #issue番号`としてください
 
-## リモートリポジトリ
+## Gitワークフロー
 以下は暫定の理想の流れです<br>
 改善点があれば遠慮なくお願いします
 
-### 1. fetch + pull
+### 1. pull
 ```
 $ git pull upstream master
-upstream/develop(master) -> master
+upstream/master -> master
 ```
 ### 2. checkout
 ```
@@ -59,25 +59,19 @@ issues/0 -> origin
 ```
 ### 4. pull request
 ```
-origin/issues/0 -> upstream/develop
+origin/issues/0 -> upstream/master
 ```
 ### 5. リリース
 ```
-upstream/develop -> upstream/master
+upstream/master を本番環境にデプロイ
 ```
 
+## 各ブランチについて
 ### upstream/master
 - プロジェクトの本体です
 - 本番にはこのリモートブランチがデプロイされます
 - ここにはpush厳禁、fetch・pull専用です
-- upstream/developからここへのマージ作業はどうしましょうかねpullreq出せるのかな
-- 暫定でローカルのmasterブランチはこのリモートブランチを追跡するようにします(developの方がいいかも？)
-
-### upstream/develop
-- 本番移行直前のリモートブランチです
-- ここもpush禁止でマージ作業にはプルリクエストを使います
-- 基本的にフォークリポジトリからここにプルリクエストを出すようにします
-- 本番前に一旦ここにマージして、問題がないかをテストします
+- 暫定でローカルのmasterブランチはこのリモートブランチを追跡するようにします
 
 ### origin
 - フォークしたリモートリポジトリです
